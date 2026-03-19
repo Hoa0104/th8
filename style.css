@@ -1,0 +1,31 @@
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    width: 600px; /* Tăng chiều rộng một chút cho thoải mái */
+    text-align: center;
+    margin-top: 100px; /* Đẩy nội dung xuống giữa màn hình cho đẹp */
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Chữ HỌ TÊN SV màu đỏ */
+.highlight {
+    color: red;
+    text-transform: uppercase;
+}
+
+/* Chữ Profile màu đỏ */
+.label-red {
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.profile-content {
+    margin-top: 20px;
+    font-size: 20px;
+}
